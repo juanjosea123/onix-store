@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mystery Store Onyx — Ecosistema SaaS B2B para estudios de belleza, barbería de autor y arte corporal.">
+    <meta name="description" content="Mystery Store Onyx — Ecosistema SaaS B2B para estudios de belleza, nail art y papelería creativa en Matamoros.">
     <title>Mystery Store Onyx | Ecosistema B2B</title>
 
     <!-- Google Fonts -->
@@ -139,6 +139,39 @@
         .normal-card .onyx-category { color: var(--onyx-text-muted); }
         .onyx-card-desc { font-size: 0.86rem; color: var(--onyx-text-muted); margin-bottom: 16px; }
         .onyx-location { color: var(--onyx-text-muted); font-size: 0.83rem; display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 12px; margin-bottom: 20px; }
+
+        /* Portal de cuentas (#portal) — Respaldo embebido en Ónix y Oro */
+        .auth-section { padding: 90px 0; background: linear-gradient(180deg, var(--onyx-black) 0%, var(--onyx-deep) 100%); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+        .auth-layout { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; }
+        .auth-intro h2 { font-size: clamp(1.9rem, 3.2vw, 2.7rem); margin: 14px 0 18px; line-height: 1.2; }
+        .auth-intro p { color: var(--onyx-text-muted); font-size: 0.96rem; max-width: 480px; margin-bottom: 24px; }
+        .auth-security-note { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 6px; background: rgba(212, 175, 55, 0.07); border: 1px solid var(--onyx-gold-border); color: var(--onyx-gold-light); font-size: 0.8rem; }
+        .auth-card { background: linear-gradient(160deg, rgba(24, 24, 28, 0.96) 0%, rgba(12, 12, 14, 0.98) 100%); border: 1px solid var(--onyx-gold-border); border-radius: 8px; padding: 32px; box-shadow: var(--shadow-elevation); }
+        .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 5px; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); border-radius: 6px; margin-bottom: 22px; }
+        .auth-tab { background: transparent; color: var(--onyx-text-muted); border: 1px solid transparent; padding: 10px 14px; font-family: 'Montserrat', sans-serif; font-size: 0.76rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1.6px; border-radius: 4px; cursor: pointer; transition: all var(--transition-fast); }
+        .auth-tab:hover { color: var(--onyx-white); }
+        .auth-tab.active { background: rgba(212, 175, 55, 0.14); color: var(--onyx-gold); border-color: var(--onyx-gold-border); }
+        .auth-message { padding: 12px 14px; border-radius: 6px; font-size: 0.84rem; margin-bottom: 18px; border: 1px solid var(--border-subtle); }
+        .auth-message.success { background: rgba(46, 160, 67, 0.14); border-color: rgba(46, 160, 67, 0.45); color: #9BE9A8; }
+        .auth-message.error { background: rgba(220, 53, 69, 0.14); border-color: rgba(220, 53, 69, 0.45); color: #F8A5AD; }
+        .auth-message.info { background: rgba(212, 175, 55, 0.12); border-color: var(--onyx-gold-border); color: var(--onyx-gold-light); }
+        .auth-form { display: flex; flex-direction: column; gap: 10px; }
+        .auth-form[hidden], .logged-in-panel[hidden], .auth-tabs[hidden], .auth-message[hidden] { display: none; }
+        .auth-form label { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--onyx-text-muted); margin-top: 6px; }
+        .auth-form input { width: 100%; background: rgba(5, 5, 5, 0.75); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 4px; color: var(--onyx-white); padding: 12px 14px; font-family: 'Montserrat', sans-serif; font-size: 0.9rem; transition: border-color var(--transition-fast), box-shadow var(--transition-fast); }
+        .auth-form input:focus { outline: none; border-color: var(--onyx-gold); box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15); }
+        .password-field { position: relative; display: flex; align-items: center; }
+        .password-field input { padding-right: 92px; }
+        .password-toggle { position: absolute; right: 10px; background: rgba(212, 175, 55, 0.1); border: 1px solid var(--onyx-gold-border); color: var(--onyx-gold-light); font-family: 'Montserrat', sans-serif; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; padding: 5px 10px; border-radius: 3px; cursor: pointer; transition: all var(--transition-fast); }
+        .password-toggle:hover { background: var(--onyx-gold); color: var(--onyx-black); }
+        .auth-form .btn-gold { margin-top: 12px; }
+        .auth-switch-copy { text-align: center; font-size: 0.82rem; color: var(--onyx-text-muted); margin-top: 10px; }
+        .text-button { background: none; border: none; color: var(--onyx-gold); font-family: 'Montserrat', sans-serif; font-size: 0.82rem; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+        .text-button:hover { color: var(--onyx-gold-light); }
+        .logged-in-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 10px 0; }
+        .logged-in-panel h3 { font-size: 1.5rem; }
+        .logged-in-panel p { color: var(--onyx-text-muted); font-size: 0.9rem; margin-bottom: 8px; }
+
         .tech-section { padding: 80px 0; }
         .tech-header { text-align: center; max-width: 600px; margin: 0 auto 50px; }
         .tech-header h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-top: 10px; }
@@ -157,7 +190,7 @@
         footer { background-color: var(--onyx-deep); border-top: 1px solid rgba(212, 175, 55, 0.15); padding: 60px 0 40px; text-align: center; }
         .footer-divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent); margin: 30px 0 20px; }
         @media (max-width: 991px) {
-            .onyx-grid-hero { grid-template-columns: 1fr; }
+            .onyx-grid-hero, .auth-layout { grid-template-columns: 1fr; }
             .onyx-grid-3 { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 768px) {
@@ -169,16 +202,17 @@
             .slide-content { padding: 0 28px; }
             .slide-overlay { background: linear-gradient(180deg, rgba(5, 5, 5, 0.75) 0%, rgba(5, 5, 5, 0.94) 100%); }
             .fader-controls { right: 24px; bottom: 20px; }
+            .auth-card { padding: 24px; }
         }
     </style>
 </head>
-<body>
+<body id="top">
 
     <!-- Navbar 100% Propio (Sin Bootstrap) -->
     <nav class="onyx-navbar" id="mainNavbar" aria-label="Navegación principal">
         <div class="onyx-container navbar-inner">
-            <a class="navbar-brand brand-font" href="#">Mystery<span>Onyx</span></a>
-            <button class="navbar-toggle-btn" type="button" id="mobileMenuBtn" aria-label="Abrir menú">&#9776;</button>
+            <a class="navbar-brand brand-font" href="#top">Mystery<span>Onyx</span></a>
+            <button class="navbar-toggle-btn" type="button" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbarNav">&#9776;</button>
             <ul class="navbar-menu" id="navbarNav">
                 <li><a class="nav-link" href="#tecnologia">Tecnología</a></li>
                 <li><a class="nav-link" href="#directorio">Cartelera Élite</a></li>
@@ -197,7 +231,7 @@
                         <span class="eyebrow-tag">Infraestructura Digital B2B</span>
                         <h1>Forja tu Imperio en <span class="text-gold-gradient">Ónix y Oro.</span></h1>
                         <p>
-                            El software como servicio (SaaS) diseñado para la élite de la belleza, la barbería y el arte corporal. Centraliza tu agenda, asegura tus anticipos y proyecta autoridad absoluta en cada reserva.
+                            El ecosistema digital diseñado para la élite de los estudios de belleza, el nail art de autor y la papelería creativa. Centraliza tu agenda, asegura tus anticipos y proyecta autoridad absoluta en cada reserva o pedido.
                         </p>
                         <div class="hero-cta-group">
                             <a href="#directorio" class="btn-gold">Explorar Ecosistema</a>
@@ -246,15 +280,16 @@
             </div>
         </section>
 
-        <!-- Cartelera Dinámica -->
+        <!-- Cartelera Dinámica (Solo 3 Negocios) -->
         <section id="directorio" class="showcase-section">
             <div class="onyx-container">
                 <div class="section-header reveal-up">
                     <h2 class="brand-font">El Estándar Onyx</h2>
-                    <p class="section-subtitle">Explora los estudios insignia que operan bajo nuestra infraestructura tecnológica.</p>
+                    <p class="section-subtitle">Explora los negocios insignia que operan bajo nuestra infraestructura tecnológica.</p>
                 </div>
 
                 <div class="fader-container reveal-up delay-100" id="onyxShowcase">
+                    <!-- Slide 0: Davila Studio -->
                     <div class="fader-slide active">
                         <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80');"></div>
                         <div class="slide-overlay"></div>
@@ -268,28 +303,30 @@
                         </div>
                     </div>
 
+                    <!-- Slide 1: Gilda Nail Art -->
                     <div class="fader-slide">
-                        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80');"></div>
+                        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=80');"></div>
                         <div class="slide-overlay"></div>
                         <div class="slide-content">
-                            <span class="slide-category">Grooming &amp; Barbería Clásica</span>
-                            <h3 class="slide-title brand-font">El Quijote Barber</h3>
-                            <p class="slide-desc">Rituales de toalla caliente, perfilado milimétrico y navaja tradicional. El estándar definitivo para el caballero contemporáneo.</p>
+                            <span class="slide-category">Nail Art &amp; Diseño de Autor</span>
+                            <h3 class="slide-title brand-font">Gilda Nail Art</h3>
+                            <p class="slide-desc">"Me empeño en darle ese estilo a esas uñas para que reluzcan contigo." Manicura rusa, estructura en gel y diseños personalizados de alta duración.</p>
                             <div class="slide-link-wrap">
-                                <a href="#servicios" class="slide-link">Acceder al Portafolio <span>&rarr;</span></a>
+                                <a href="gilda-prospecto.html" class="slide-link">Acceder al Portafolio <span>&rarr;</span></a>
                             </div>
                         </div>
                     </div>
 
+                    <!-- Slide 2: Danny Creative -->
                     <div class="fader-slide">
-                        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=1200&q=80');"></div>
+                        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1200&q=80');"></div>
                         <div class="slide-overlay"></div>
                         <div class="slide-content">
-                            <span class="slide-category">Arte Corporal &amp; Bioseguridad</span>
-                            <h3 class="slide-title brand-font">Mech Tattoo</h3>
-                            <p class="slide-desc">Transformando la piel en lienzo bajo normas médicas estrictas. Tinta sólida, hiperrealismo y diseño exclusivo de autor.</p>
+                            <span class="slide-category">Papelería Creativa &amp; Branding</span>
+                            <h3 class="slide-title brand-font">Danny Creative</h3>
+                            <p class="slide-desc">Papelería artesanal personalizada para fiestas, regalos y emprendimientos: cake toppers, cajitas dulces, invitaciones impresas y digitales, photocards y empaques de autor.</p>
                             <div class="slide-link-wrap">
-                                <a href="#servicios" class="slide-link">Acceder al Portafolio <span>&rarr;</span></a>
+                                <a href="danny_creative.html" class="slide-link">Acceder al Portafolio <span>&rarr;</span></a>
                             </div>
                         </div>
                     </div>
@@ -297,8 +334,8 @@
                     <div class="fader-controls">
                         <div class="fader-dots">
                             <button class="fader-dot active" type="button" data-slide="0" aria-label="Mostrar Davila Studio"></button>
-                            <button class="fader-dot" type="button" data-slide="1" aria-label="Mostrar El Quijote Barber"></button>
-                            <button class="fader-dot" type="button" data-slide="2" aria-label="Mostrar Mech Tattoo"></button>
+                            <button class="fader-dot" type="button" data-slide="1" aria-label="Mostrar Gilda Nail Art"></button>
+                            <button class="fader-dot" type="button" data-slide="2" aria-label="Mostrar Danny Creative"></button>
                         </div>
                         <button class="fader-nav-btn" type="button" id="prevSlideBtn" aria-label="Estudio anterior">&#8592;</button>
                         <button class="fader-nav-btn" type="button" id="nextSlideBtn" aria-label="Siguiente estudio">&#8594;</button>
@@ -307,19 +344,21 @@
             </div>
         </section>
 
-        <!-- Directorio Filtrable -->
+        <!-- Directorio Filtrable (Solo 3 Negocios) -->
         <section id="servicios" class="directory-section">
             <div class="onyx-container">
                 <div class="directory-header-bar reveal-up">
-                    <h3 class="directory-title brand-font">Directorio de Estudios</h3>
+                    <h3 class="directory-title brand-font">Directorio de Negocios</h3>
                     <div class="filter-pills">
                         <button type="button" class="filter-btn active" data-filter="all">Todos</button>
                         <button type="button" class="filter-btn" data-filter="premium">Nivel Onyx</button>
-                        <button type="button" class="filter-btn" data-filter="belleza">Belleza &amp; Lash</button>
+                        <button type="button" class="filter-btn" data-filter="belleza">Belleza &amp; Nail Art</button>
+                        <button type="button" class="filter-btn" data-filter="papeleria">Papelería Creativa</button>
                     </div>
                 </div>
 
                 <div class="onyx-grid-3" id="servicesGrid">
+                    <!-- Tarjeta 1: Davila Studio -->
                     <div class="service-item reveal-up delay-100" data-category="premium belleza">
                         <article class="onyx-card premium-card">
                             <div class="onyx-card-media">
@@ -332,45 +371,49 @@
                                 <p class="onyx-card-desc">Protocolos clínicos capilares, alaciados orgánicos y bioseguridad certificada con agenda prioritaria.</p>
                                 <div class="onyx-location">
                                     <span>&#9670;</span>
-                                    <span>Zona Centro</span>
+                                    <span>Zona Centro, Matamoros</span>
                                 </div>
                                 <a href="davila-prospecto.html" class="btn-gold btn-block">Ver Experiencia</a>
                             </div>
                         </article>
                     </div>
 
+                    <!-- Tarjeta 2: Gilda Nail Art -->
                     <div class="service-item reveal-up delay-200" data-category="belleza">
                         <article class="onyx-card normal-card">
                             <div class="onyx-card-media">
-                                <div class="onyx-card-img" style="background-image: url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80');"></div>
+                                <div class="onyx-card-img" style="background-image: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80');"></div>
+                                <div class="onyx-badge">NAIL ARTIST ONYX</div>
                             </div>
                             <div class="onyx-card-body">
-                                <h4 class="onyx-card-title brand-font">Uñas de Autor</h4>
+                                <h4 class="onyx-card-title brand-font">Gilda Nail Art</h4>
                                 <p class="onyx-category">Nail Art &amp; Spa</p>
-                                <p class="onyx-card-desc">Manicura rusa, estructura en gel de alta duración y experiencia relajante de autor.</p>
+                                <p class="onyx-card-desc">Manicura rusa, estructura en gel de alta duración y diseños de autor para que tus uñas reluzcan contigo.</p>
                                 <div class="onyx-location">
                                     <span>&#9670;</span>
-                                    <span>Plaza Fiesta</span>
+                                    <span>Plaza Fiesta, Matamoros</span>
                                 </div>
-                                <a href="gilda-prospecto.html" class="btn-gold btn-block">Ver Experiencia </a>
+                                <a href="gilda-prospecto.html" class="btn-gold btn-block">Ver Experiencia</a>
                             </div>
                         </article>
                     </div>
 
-                    <div class="service-item reveal-up delay-300" data-category="belleza">
-                        <article class="onyx-card normal-card">
+                    <!-- Tarjeta 3: Danny Creative -->
+                    <div class="service-item reveal-up delay-300" data-category="premium papeleria">
+                        <article class="onyx-card premium-card">
                             <div class="onyx-card-media">
-                                <div class="onyx-card-img" style="background-image: url('https://images.unsplash.com/photo-1516975080661-460d96d91bb4?auto=format&fit=crop&w=600&q=80');"></div>
+                                <div class="onyx-card-img" style="background-image: url('https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80');"></div>
+                                <div class="onyx-badge">PREMIUM ONYX</div>
                             </div>
                             <div class="onyx-card-body">
-                                <h4 class="onyx-card-title brand-font">Lash Studio Mx</h4>
-                                <p class="onyx-category">Extensiones &amp; Lifting</p>
-                                <p class="onyx-card-desc">Diseño personalizado fibra por fibra, laminado de cejas y cuidado integral de pestañas.</p>
+                                <h4 class="onyx-card-title brand-font">Danny Creative</h4>
+                                <p class="onyx-category">Papelería Creativa</p>
+                                <p class="onyx-card-desc">Cake toppers, cajitas dulces, invitaciones impresas y digitales, photocards, stickers y piezas de identidad visual para emprendimientos.</p>
                                 <div class="onyx-location">
                                     <span>&#9670;</span>
-                                    <span>Sendero Nacional</span>
+                                    <span>Matamoros, Tamps.</span>
                                 </div>
-                                <a href="#portal" class="btn-outline-onyx btn-block">Ver Perfil</a>
+                                <a href="danny_creative.html" class="btn-gold btn-block">Ver Experiencia</a>
                             </div>
                         </article>
                     </div>
@@ -433,7 +476,7 @@
                         <button class="btn-gold btn-block" type="submit">Crear cuenta</button>
                         <p class="auth-switch-copy">¿Ya tienes cuenta? <button class="text-button" type="button" data-open-auth="login">Inicia sesión</button></p>
                     </form>
-                    <script type='module' src='js/auth.js'></script>
+                    <script type="module" src="js/auth.js"></script>
                 </div>
             </div>
         </section>
@@ -490,12 +533,20 @@
     <!-- Lógica Interactiva 100% Vanilla JS (Sin Bootstrap JS) -->
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            // Menú móvil propio
+            // Menú móvil propio con cierre automático y aria-expanded
             const mobileMenuBtn = document.getElementById("mobileMenuBtn");
             const navbarNav = document.getElementById("navbarNav");
             if (mobileMenuBtn && navbarNav) {
                 mobileMenuBtn.addEventListener("click", () => {
-                    navbarNav.classList.toggle("open");
+                    const isOpen = navbarNav.classList.toggle("open");
+                    mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+                });
+
+                navbarNav.querySelectorAll("a").forEach((link) => {
+                    link.addEventListener("click", () => {
+                        navbarNav.classList.remove("open");
+                        mobileMenuBtn.setAttribute("aria-expanded", "false");
+                    });
                 });
             }
 
@@ -641,7 +692,7 @@
                     throw new Error(unavailableMessage);
                 }
                 const result = await response.json().catch(() => null);
-                if (!response.ok || !result.ok) {
+                if (!response.ok || !result || !result.ok) {
                     throw new Error(result?.message || unavailableMessage);
                 }
                 return result;
